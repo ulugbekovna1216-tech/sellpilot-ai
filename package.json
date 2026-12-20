@@ -1,1 +1,12 @@
-{"name":"sellpilot-ai","private":true,"scripts":{"dev":"wrangler pages dev ."},"devDependencies":{"wrangler":"^4.0.0"}}
+{
+  "name": "sellpilot-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev .",
+    "build": "echo Build started"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
